@@ -658,10 +658,10 @@ document.addEventListener('DOMContentLoaded', function() {
                         window.location.href = "bubble-game.html";
                     }, 2000); // 2 sec delay so user can see result
                 }
-                else if (moodLabel === "Neutral" || moodLabel === "Sad") {
+                else if (moodLabel === "Neutral" || moodLabel === "Sad" || moodLabel === "Fear") {
                     window.location.href = "gratitude-game.html";
                 }
-                else if (moodLabel === "Happy") {
+                else if (moodLabel === "Happy" || moodLabel === "Surprise") {
                     window.location.href = "memory-game.html";
                 }
                 

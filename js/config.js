@@ -8,13 +8,8 @@
         !window.location.hostname.includes('file://');
 
     if (isProduction) {
-
-        // Production
-        window.ENV_API_URL = 'https://backend-calmspace.onrender.com';
-
-        // ML Flask URL
-        window.ML_API_URL = 'https://backend-calmspace-1.onrender.com';
-
+        // Production environment
+        window.ENV_API_URL = 'https://calmspace-9a0l.onrender.com';
         console.log('Running in production mode');
 
     } else {

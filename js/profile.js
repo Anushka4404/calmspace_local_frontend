@@ -1,5 +1,9 @@
 // Profile Page JavaScript
+<<<<<<< HEAD
 const BASE_URL = "http://localhost:5001";
+=======
+const BASE_URL = window.ENV_CONFIG?.backendApiUrl || "https://backend-calmspace-2.onrender.com";
+>>>>>>> f664b8ec0814451306e971bdd6327342dc878b7f
 
 document.addEventListener('DOMContentLoaded', function() {
     // Check if user is logged in
